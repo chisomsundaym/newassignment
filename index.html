@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Greeting System</title>
+</head>
+<body>
+
+    <h1>STUDENT GREETING SYSTEM</h1>
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <button id="submitBtn">Submit</button>
+
+    <p id="reply"></p>
+
+    <script>
+        const nameInput = document.getElementById("name");
+        const reply = document.getElementById("reply");
+        const button = document.getElementById("submitBtn");
+
+        button.addEventListener("click", function () {
+
+            if (nameInput.value.trim() === "") {
+                reply.textContent = "Please enter your name.";
+                reply.style.color = "red";
+            } else {
+                reply.textContent = "Welcome, " + nameInput.value + "!";
+                reply.style.color = "blue";
+            }
+
+        });
+    </script>
+
+</body>
+</html>
